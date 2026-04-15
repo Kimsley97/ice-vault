@@ -1,0 +1,158 @@
+import React from "react";
+
+export default function App() {
+  // JSON-LD Structured Data for Local Business + Services
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Ice Vault",
+    "description": "24-hour ice supply and mobile freezer rental in Bloemfontein. Fresh 2kg and 3kg ice cubes for events, funerals, parties and businesses.",
+    "url": "https://yourdomain.com", // Replace with your actual Vercel URL after deployment
+    "telephone": "+27685715458",
+    "email": "icevault03@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bloemfontein",
+      "addressRegion": "Free State",
+      "addressCountry": "South Africa"
+    },
+    "openingHours": "Mo-Su 00:00-24:00",
+    "areaServed": "Bloemfontein and surrounding areas in the Free State",
+    "makesOffer": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "name": "2kg Ice Cubes"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "name": "3kg Ice Cubes"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Mobile Freezer Rental"
+        }
+      }
+    ]
+  };
+
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-blue-950 via-cyan-950 to-slate-900 text-white">
+      {/* Header */}
+      <header className="py-8 text-center">
+        <div className="flex items-center justify-center gap-3 mb-2">
+          <span className="text-6xl">❄️</span>
+          <h1 className="text-5xl font-bold tracking-tight">ICE VAULT</h1>
+        </div>
+        <p className="text-xl text-cyan-300">Fresh Ice Cubes • 24-Hour Delivery • Bloemfontein</p>
+        <p className="mt-2 text-emerald-400 font-medium">🕒 Open 24 Hours a Day</p>
+      </header>
+
+      {/* Hero Section - Strong keywords */}
+      <section className="max-w-4xl mx-auto px-6 py-12 text-center">
+        <div className="bg-white/10 backdrop-blur-lg rounded-3xl p-10 shadow-2xl border border-white/20">
+          <h2 className="text-4xl font-semibold mb-6">
+            24-Hour Ice Supply &amp; Mobile Freezer Rental in Bloemfontein
+          </h2>
+          <p className="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
+            Premium <strong>2kg and 3kg ice cubes</strong> delivered fast for events, funerals, parties, 
+            businesses and daily needs. We also rent reliable mobile freezers for meat, beverages and more.
+          </p>
+
+          <div className="flex flex-wrap gap-4 justify-center">
+            <a href="https://wa.me/27685715458" target="_blank" rel="noopener noreferrer">
+              <button className="bg-green-500 hover:bg-green-600 transition px-8 py-4 rounded-full font-semibold text-lg flex items-center gap-2">
+                📱 Get Quote on WhatsApp
+              </button>
+            </a>
+            <a href="tel:0685715458">
+              <button className="bg-white text-slate-900 hover:bg-gray-100 transition px-8 py-4 rounded-full font-semibold text-lg">
+                📞 Call 068 571 5458
+              </button>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Services - Keyword rich */}
+      <section className="max-w-5xl mx-auto px-6 py-16">
+        <h2 className="text-3xl font-bold text-center mb-12">Ice Services in Bloemfontein</h2>
+        <div className="grid md:grid-cols-3 gap-8">
+          
+          <div className="bg-white/10 backdrop-blur p-8 rounded-2xl border border-white/10 hover:border-cyan-400 transition">
+            <div className="text-5xl mb-4">🧊</div>
+            <h3 className="text-2xl font-semibold mb-3">Ice Cubes 2kg &amp; 3kg</h3>
+            <p className="text-gray-300 mb-4">
+              Fresh, high-quality ice cubes in convenient 2kg and 3kg bags. 
+              Perfect for events, funerals, parties, braais and commercial use.
+            </p>
+            <p className="text-sm text-cyan-300">Same-day and after-hours delivery available</p>
+          </div>
+
+          <div className="bg-white/10 backdrop-blur p-8 rounded-2xl border border-white/10 hover:border-cyan-400 transition">
+            <div className="text-5xl mb-4">🚚</div>
+            <h3 className="text-2xl font-semibold mb-3">Mobile Freezer Rental</h3>
+            <p className="text-gray-300">
+              Rent our mobile freezers for safe storage of meat, beverages, dairy, 
+              and other perishables during events, functions or temporary needs.
+            </p>
+          </div>
+
+          <div className="bg-white/10 backdrop-blur p-8 rounded-2xl border border-white/10 hover:border-cyan-400 transition">
+            <div className="text-5xl mb-4">⚡</div>
+            <h3 className="text-2xl font-semibold mb-3">24-Hour Ice Delivery</h3>
+            <p className="text-gray-300">
+              Reliable ice delivery anytime — day or night across Bloemfontein 
+              and surrounding areas in the Free State.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Location & Contact */}
+      <section className="bg-black/30 py-16">
+        <div className="max-w-4xl mx-auto px-6 text-center">
+          <h2 className="text-3xl font-bold mb-8">Ice Delivery Bloemfontein – Open 24/7</h2>
+          
+          <div className="bg-white/10 backdrop-blur p-8 rounded-3xl mb-10">
+            <p className="text-xl mb-6">
+              Proudly serving Bloemfontein and the Free State with fast, reliable ice supply and freezer rentals.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-6 justify-center text-lg">
+              <p>📍 Bloemfontein, Free State, South Africa</p>
+              <p>🕒 Open 24 Hours • 7 Days a Week</p>
+            </div>
+          </div>
+
+          <div className="space-y-4 text-lg mb-10">
+            <p>📞 <a href="tel:0685715458" className="hover:text-cyan-300">068 571 5458</a></p>
+            <p>📧 <a href="mailto:icevault03@gmail.com" className="hover:text-cyan-300">icevault03@gmail.com</a></p>
+          </div>
+
+          <a href="https://wa.me/27685715458" target="_blank" rel="noopener noreferrer">
+            <button className="w-full max-w-md bg-green-500 hover:bg-green-600 py-5 rounded-2xl font-bold text-xl transition">
+              WhatsApp for Ice Quotes &amp; Delivery
+            </button>
+          </a>
+        </div>
+      </section>
+
+      {/* Structured Data Script */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
+
+      <footer className="text-center py-8 text-gray-400 text-sm">
+        © 2026 Ice Vault • Bloemfontein, Free State, South Africa • 24-Hour Ice Supply &amp; Freezer Rental
+      </footer>
+    </div>
+  );
+}
